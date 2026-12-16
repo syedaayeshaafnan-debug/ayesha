@@ -1,0 +1,6 @@
+{
+  "name": "Sania Clothings Hub",
+  "description": "Luxury makeup & beauty boutique crafted in sky blue and rose pink, featuring curated cosmetics and direct WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
