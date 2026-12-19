@@ -37,9 +37,9 @@ export function HomePage({
               Breathable color, tailored for luminous skin.
             </h1>
             <p className="mt-5 text-base text-[#475569] leading-relaxed max-w-md">
-              Silk-finish foundations, rosewater cheek palettes, and velvet lipsticks crafted in
-              our signature sky-blue and petal-pink studio palette. Order online and confirm
-              directly with our boutique owner on WhatsApp.
+              Small-batch, skin-first vegan color cosmetics personally shade-matched on WhatsApp for
+              12+ hour humidity-proof wear. Silk-finish foundations, rosewater cheek palettes, and
+              velvet lipsticks starting at ₹699, confirmed directly with our boutique owner.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -62,7 +62,9 @@ export function HomePage({
             </div>
 
             <div className="mt-8 pt-6 border-t border-[#E3EDF5] flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-[#64748B]">
-              <span>Cruelty-Free Formulas</span>
+              <span>5/5 Rated (100 Reviews)</span>
+              <span aria-hidden="true">·</span>
+              <span>100% Vegan &amp; Cruelty-Free</span>
               <span aria-hidden="true">·</span>
               <span>Free Delivery Over ₹1,499</span>
               <span aria-hidden="true">·</span>
@@ -140,7 +142,7 @@ export function HomePage({
             </h2>
             <p className="mt-4 text-base text-[#475569] leading-relaxed">
               Every complexion behaves differently under real daylight and humid evenings. At
-              Ayesha Beauty Products, your order connects straight to our founder’s WhatsApp desk—so
+              Ayesha Beauty Products, your order connects straight to our founder’s WhatsApp desk, so
               if you want a quick undertone check or custom bridal gift wrapping, you speak
               directly with a makeup specialist rather than an automated bot.
             </p>

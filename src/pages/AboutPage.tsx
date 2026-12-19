@@ -18,16 +18,44 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
             Thoughtful color cosmetics designed for real light and everyday grace.
           </h1>
           <p className="mt-4 text-base text-[#475569] leading-relaxed">
-            Ayesha Beauty Products began with a clear conviction: beauty shopping should feel like
-            visiting an attentive personal boutique rather than navigating noisy marketplaces.
-            Our sky-blue and rose-pink palette reflects that balance—fresh, calming skincare
-            foundations paired with joyful, expressive pigments.
+            Founded in 2026, Ayesha Beauty Products began with a clear conviction: beauty shopping
+            should feel like visiting an attentive personal boutique rather than navigating noisy
+            marketplaces. Our sky-blue and rose-pink palette reflects that balance: fresh, calming
+            skincare foundations paired with joyful, expressive pigments.
           </p>
           <p className="mt-4 text-base text-[#475569] leading-relaxed">
-            Every lipstick, serum primer, and blush quartet in our collection is small-batch
-            formulated without parabens, mineral oil, or heavy fragrance, tested to stay luminous
-            through warm afternoons and celebratory evenings alike.
+            Supported by our dedicated 5-person studio team, every lipstick, serum primer, and
+            blush quartet in our collection is small-batch formulated without parabens, mineral oil,
+            or heavy fragrance, tested to stay luminous through warm afternoons and celebratory
+            evenings alike, and backed by a 5/5 rating across 100 verified customer reviews.
           </p>
+
+          <dl className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div className="p-3.5 rounded-xl bg-[#F5FAFE] border border-[#DCEBF7]">
+              <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#0284C7]">
+                Founded
+              </dt>
+              <dd className="mt-1 text-base font-semibold text-[#132033] tabular-nums">2026</dd>
+            </div>
+            <div className="p-3.5 rounded-xl bg-[#FDF4F8] border border-[#F8DCE9]">
+              <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#DB2777]">
+                Studio Team
+              </dt>
+              <dd className="mt-1 text-base font-semibold text-[#132033] tabular-nums">5 Specialists</dd>
+            </div>
+            <div className="p-3.5 rounded-xl bg-[#F5FAFE] border border-[#DCEBF7]">
+              <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#0284C7]">
+                Trust Rating
+              </dt>
+              <dd className="mt-1 text-base font-semibold text-[#132033] tabular-nums">5/5 (100 Reviews)</dd>
+            </div>
+            <div className="p-3.5 rounded-xl bg-[#FDF4F8] border border-[#F8DCE9]">
+              <dt className="text-[11px] font-semibold uppercase tracking-wider text-[#DB2777]">
+                Starting Price
+              </dt>
+              <dd className="mt-1 text-base font-semibold text-[#132033] tabular-nums">₹699</dd>
+            </div>
+          </dl>
 
           <div className="mt-8 flex flex-wrap gap-4">
             <button
